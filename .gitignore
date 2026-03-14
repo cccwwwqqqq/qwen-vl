@@ -1,0 +1,101 @@
+# 模型文件
+model/
+embedding model/
+embedding_cache/
+voice model/generator model/
+voice model/diffusion model/
+voice model/discriminator model/
+
+# 训练输出
+multimodal SFT/output/
+style SFT/output/
+RAG/rag_storage/
+
+# 推理结果
+inference_results/
+*/inference_results/
+eval/interview_pack/
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+temp/
+tmp/
+
+# 数据文件
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# 图像文件（可选，如果不想上传测试图片）
+# images/
+# train loss/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 环境变量
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 其他
+*.bak
+*.backup
+*.old
